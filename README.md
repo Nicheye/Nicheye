@@ -14,6 +14,8 @@ I build scalable, observable, revenue-driven backend systems with a strong produ
 
 Hackathon participant and prize winner.
 
+for more - www.linkedin.com/in/misha-shpilevsky-321774340
+
 ---
 
 ## 🛠 Stack
